@@ -1,5 +1,9 @@
 # PriorBEV: Vertical Context Guided BEV Perception for Indoor 3D Object Detection
 
+[][], [Kangxiong Qin][kq], [][], [][]
+
+[[`PriorBEV Paper`]()]
+
 This is the official implementation of the paper "PriorBEV: Vertical Context Guided BEV Perception for Indoor 3D Object Detection" (published in ..) .
 
 ---
@@ -33,7 +37,7 @@ This is the official implementation of the paper "PriorBEV: Vertical Context Gui
 |---|---:|---:|---:|
 | PriorBEV | ConvNeXt-Base | 68.4 | 52.2 |
 | PriorBEV* | ConvNeXt-XLarge | **69.7** | **53.9** |
-
+- Visualization of PriorBEV detection results across various scenes in the SUN RGB-D dataset:
 <p align="center">
   <img src="./fig/s1.png" width="95%">
 </p>
@@ -44,7 +48,7 @@ This is the official implementation of the paper "PriorBEV: Vertical Context Gui
 |---|---|---:|---:|
 | PriorBEV | ConvNeXt-Base | 41.9 | **60.5** |
 | PriorBEV* | ConvNeXt-XLarge | **43.5** | 59.2 |
-
+- Visualization of PriorBEV detection results on the ARKitScenes and Objectron datasets:
 <p align="center">
   <img src="./fig/s2.png" width="95%">
 </p>
