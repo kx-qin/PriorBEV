@@ -52,15 +52,15 @@ This is the official implementation of the paper "PriorBEV: Vertical Context Gui
 ---
 
 ## Table of Contents:
-1. [Repository Structure](#Repository Structure)
+1. [Repository Structure](#Structure)
 2. [Installation](#Installation)
-3. [Dataset Preparation](#Dataset Preparation)
+3. [Dataset Preparation](#data)
 4. [Training](#Training)
 5. [Evaluation](#Evaluation)
 6. [License](#License)
 7. [Citing](#Citing)
 
-## Repository Structure
+## Repository Structure<a name="structure"></a>
 
 ```text
 PriorBEV/
@@ -91,7 +91,7 @@ bash install_env.sh
 
 ---
 
-## Dataset Preparation
+## Dataset Preparation<a name="data"></a>
 The generated dataset folder should look like:
 
 datasets/
