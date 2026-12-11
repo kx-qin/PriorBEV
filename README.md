@@ -63,7 +63,7 @@ This is the official implementation of the paper "PriorBEV: Vertical Context Gui
 
 ## Installation
 
-The provided environment script can be used as a starting point:
+We provide the script file install_env.sh to install all the dependencies.
 
 ```bash
 bash install_env.sh
@@ -92,25 +92,6 @@ data_preparation/
 ├── arkitscenes_prepare.py
 └── objectron_prepare.py
 ```
-A simplified directory layout is shown below; exact subdirectories and filenames must agree with the paths stored in the JSON annotations and with the preparation scripts:
-
-```text
-datasets/
-├── Omni3D/
-│   ├── SUNRGBD_*.json
-│   ├── ARKitScenes_*.json
-│   └── Objectron_*.json
-├── MM-Omni3D/
-│   ├── stats.json
-│   ├── SUNRGBD_*.json
-│   ├── ARKitScenes_*.json
-│   └── Objectron_*.json
-├── SUNRGBD/                 # Original RGB-D data and generated point clouds
-├── ARKitScenes/             # Original images/depth/metadata and point clouds
-└── Objectron/               # Objectron data and metadata
-```
-
-The `file_path`, `depth_file_path`, and point-cloud paths in the JSON files are resolved relative to the dataset root used by the loader. Verify these paths before starting a long training run.
 
 ---
 
