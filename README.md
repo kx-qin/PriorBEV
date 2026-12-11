@@ -16,7 +16,7 @@ The method is evaluated on three indoor datasets: **SUN RGB-D**, **ARKitScenes**
 We compare PriorBEV with representative indoor 3D object detection methods on the SUN RGB-D dataset. The figure illustrates the performance progression in terms of mAP@0.25 and mAP@0.50 from 2019 to 2027.
 
 <p align="center">
-  <img src="fig/l1.png"
+  <img src="./fig/l1.png"
        width="95%"
        alt="Performance comparison of indoor 3D object detection methods on SUN RGB-D">
 </p>
@@ -28,7 +28,7 @@ PriorBEV is a BEV-based framework for indoor multimodal
 3D object detection.
 
 <p align="center">
-  <img src="fig/priorbev.pdf" width="95%">
+  <img src="./fig/p1.png" width="95%">
 </p>
 
 **Overview of PriorBEV.** The framework integrates RGB
@@ -85,7 +85,7 @@ PriorBEV is evaluated on SUN RGB-D using ConvNeXt-Base. PriorBEV* uses the stron
 With ConvNeXt-Base, PriorBEV improves over GLFF3D by 1.4 percentage points at mAP@0.50. PriorBEV* improves over GLFF3D by 0.6 and 3.1 percentage points at mAP@0.25 and mAP@0.50, respectively.
 
 <p align="center">
-  <img src="fig/s1.pdf" width="95%">
+  <img src="./fig/s1.png" width="95%">
 </p>
 
 ### ARKitScenes and Objectron
@@ -98,7 +98,7 @@ The following results use the mAP@[0.50:0.95] evaluation protocol reported in th
 | PriorBEV* | ConvNeXt-XLarge | **43.5** | 59.2 |
 
 <p align="center">
-  <img src="fig/s2.pdf" width="95%">
+  <img src="./fig/s2.png" width="95%">
 </p>
 
 These experiments evaluate generalization across diverse indoor scenes and object-centric detection settings.
