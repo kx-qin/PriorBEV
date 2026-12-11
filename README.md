@@ -35,13 +35,6 @@ PriorBEV is a BEV-based framework for indoor multimodal
 and point cloud features through QAM, BEV fusion, and
 VPRM to recover vertical geometric information.
 
-### Motivation
-
-BEV provides a unified metric representation for multimodal 3D perception, but the projection from voxel space to BEV compresses the vertical dimension. As a result, different vertical structures may be aggregated at the same BEV location, making height-related information difficult to recover from BEV features alone.
-
-Indoor scenes typically involve shorter sensing ranges and more spatially constrained layouts than outdoor autonomous-driving scenes. In this setting, front-view features can retain useful height-related structures, including object contours, vertical boundaries, and height variations. PriorBEV exploits these features as geometric priors while maintaining the spatial organization of BEV.
-
-
 ### Architecture
 
 ```mermaid
@@ -102,18 +95,6 @@ The following results use the mAP@[0.50:0.95] evaluation protocol reported in th
 </p>
 
 These experiments evaluate generalization across diverse indoor scenes and object-centric detection settings.
-
-### Ablation highlights on SUN RGB-D
-
-| Configuration | mAP@0.25 | mAP@0.50 |
-|---|---:|---:|
-| Baseline | 58.2 | 31.7 |
-| Baseline + QAM (image branch) | 62.0 | 45.4 |
-| Baseline + QAM (point-cloud branch) | 67.6 | 51.1 |
-| Baseline + VPRM | 67.5 | 50.8 |
-| Full PriorBEV | **68.4** | **52.2** |
-
-The ablations show that QAM and VPRM provide complementary benefits: QAM strengthens structured 3D feature learning, while VPRM recovers height-aware geometric cues from the front-view representation.
 
 ---
 
