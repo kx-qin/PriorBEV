@@ -1,19 +1,12 @@
 # PriorBEV: Vertical Context Guided BEV Perception for Indoor 3D Object Detection
 
-PriorBEV is a **BEV-based multimodal framework for indoor 3D object detection**. It jointly processes RGB images and point clouds, and addresses the loss of vertical geometric information caused by projecting 3D features onto a horizontal Bird's-Eye View (BEV) plane.
-
-Rather than replacing BEV with a perspective representation, PriorBEV preserves the spatial consistency of BEV and retrieves complementary height-related geometric cues from front-view features. The framework introduces two key modules:
-
-- **Quadruple Attention Module (QAM)** enhances 3D image and point-cloud features by modeling channel dependencies and spatial correlations on three orthogonal planes.
-- **Vertical Prior Retrieval Module (VPRM)** establishes cross-view correspondences between BEV and front-view features, then retrieves front-view geometric priors to compensate for vertical information weakened by BEV projection.
-
-The method is evaluated on three indoor datasets: **SUN RGB-D**, **ARKitScenes**, and **Objectron**.
+This is the official implementation of the paper "PriorBEV: Vertical Context Guided BEV Perception for Indoor 3D Object Detection" (published in ..) .
 
 ---
 
 ## Performance Comparison
 
-We compare PriorBEV with representative indoor 3D object detection methods on the SUN RGB-D dataset. The figure illustrates the performance progression in terms of mAP@0.25 and mAP@0.50 from 2019 to 2027.
+- We compare PriorBEV with representative indoor 3D object detection methods on the SUN RGB-D dataset.
 
 <p align="center">
   <img src="./fig/l1.png"
@@ -24,16 +17,12 @@ We compare PriorBEV with representative indoor 3D object detection methods on th
 
 ## Overview
 
-PriorBEV is a BEV-based framework for indoor multimodal
+- PriorBEV is a BEV-based framework for indoor multimodal
 3D object detection.
 
 <p align="center">
   <img src="./fig/p1.png" width="95%">
 </p>
-
-**Overview of PriorBEV.** The framework integrates RGB
-and point cloud features through QAM, BEV fusion, and
-VPRM to recover vertical geometric information.
 
 ---
 
@@ -44,8 +33,6 @@ VPRM to recover vertical geometric information.
 |---|---:|---:|---:|
 | PriorBEV | ConvNeXt-Base | 68.4 | 52.2 |
 | PriorBEV* | ConvNeXt-XLarge | **69.7** | **53.9** |
-
-With ConvNeXt-Base, PriorBEV improves over GLFF3D by 1.4 percentage points at mAP@0.50. PriorBEV* improves over GLFF3D by 0.6 and 3.1 percentage points at mAP@0.25 and mAP@0.50, respectively.
 
 <p align="center">
   <img src="./fig/s1.png" width="95%">
@@ -63,6 +50,15 @@ With ConvNeXt-Base, PriorBEV improves over GLFF3D by 1.4 percentage points at mA
 </p>
 
 ---
+
+## Table of Contents:
+1. [Repository Structure](#Repository Structure)
+2. [Installation](#Installation)
+3. [Dataset Preparation](#Dataset Preparation)
+4. [Training](#Training)
+5. [Evaluation](#Evaluation)
+6. [License](#License)
+7. [Citing](#Citing)
 
 ## Repository Structure
 
@@ -173,7 +169,7 @@ python tools/train_net.py \
 ---
 ## License
 
-## Citation
+## Citing
 
 If you find this work useful, please cite the PriorBEV paper. Replace the author and publication fields below with the final bibliographic information before publishing the repository:
 
