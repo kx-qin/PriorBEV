@@ -52,32 +52,12 @@ This is the official implementation of the paper "PriorBEV: Vertical Context Gui
 ---
 
 ## Table of Contents:
-1. [Repository Structure](#Structure)
-2. [Installation](#Installation)
-3. [Dataset Preparation](#data)
-4. [Training](#Training)
-5. [Evaluation](#Evaluation)
-6. [License](#License)
-7. [Citing](#Citing)
-
-## Repository Structure<a name="structure"></a>
-
-```text
-PriorBEV/
-├── configs/                 # Model and training configurations
-├── data_preparation/        # Dataset conversion/preparation scripts
-├── model/
-│   ├── data/                # Dataset registration, mapping and loading
-│   ├── evaluation/          # Omni3D-style evaluation
-│   ├── modeling/            # PriorBEV architecture and modules
-│   ├── solver/              # Optimizer, scheduler and checkpoint utilities
-│   └── util/                # Shared utilities
-├── tools/
-│   └── train_net.py         # Training and evaluation entry point
-├── voxel_pooling/           # Custom voxel pooling operator
-├── install_env.sh           # Environment setup script
-└── setup_voxel_pooling.py   # Build script for voxel pooling
-```
+1. [Installation](#Installation)
+2. [Dataset Preparation](#data)
+3. [Training](#Training)
+4. [Evaluation](#Evaluation)
+5. [License](#License)
+6. [Citing](#Citing)
 
 ---
 
@@ -112,15 +92,6 @@ data_preparation/
 ├── arkitscenes_prepare.py
 └── objectron_prepare.py
 ```
-
-Update the dataset-root arguments and placeholder paths in each script to match your local data locations before execution. In particular:
-
-- `sunrgbd_prepare.py` reads SUN RGB-D split annotations and raw RGB-D data, and generates the corresponding point-cloud data and converted annotations.
-- `arkitscenes_prepare.py` reads Omni3D-format annotations together with the ARKitScenes raw metadata, images, and depth data, and generates point clouds.
-- `objectron_prepare.py` reads Omni3D-format annotations and Objectron metadata; the Objectron schema/protobuf definitions must be available in the Python environment.
-
-The dataset registration code also expects the dataset statistics file `datasets/MM-Omni3D/stats.json`. Make sure it is present along with the converted split JSON files and all referenced image, depth, and point-cloud files.
-
 A simplified directory layout is shown below; exact subdirectories and filenames must agree with the paths stored in the JSON annotations and with the preparation scripts:
 
 ```text
